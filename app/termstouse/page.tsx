@@ -5,6 +5,9 @@ import BackToTop from "../exhibitor-resource-center/component/BackToTop"
 export const metadata: Metadata = {
     title: "Terms of Use | IndiaMet",
     description: "Terms and conditions governing the use of IndiaMet website. Read our terms of use, policies, and legal information.",
+    alternates: {
+        canonical: "https://www.indiametexpo.com/termstouse",
+    },
 }
 
 export default function TermsOfUsePage() {

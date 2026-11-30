@@ -1,35 +1,46 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       {
-        protocol: 'https',
-        hostname: 'images.unsplash.com',
-        pathname: '/**',
+        protocol: "https",
+        hostname: "images.unsplash.com",
+        pathname: "/**",
       },
       {
-        protocol: 'https',
-        hostname: 'placehold.co',
-        pathname: '/**',
+        protocol: "https",
+        hostname: "placehold.co",
+        pathname: "/**",
       },
     ],
-    // Allow unoptimized images as fallback
-    unoptimized: process.env.NODE_ENV === 'development',
+    unoptimized: process.env.NODE_ENV === "development",
   },
-  // Disable strict SSL for development only
-  ...(process.env.NODE_ENV === 'development' && {
+
+  ...(process.env.NODE_ENV === "development" && {
     serverExternalPackages: [],
   }),
+
   async rewrites() {
     return [
       {
-        source: '/terms-of-use',
-        destination: '/termstouse',
+        source: "/terms-of-use",
+        destination: "/termstouse",
       },
       {
-        source: '/cookie-policy',
-        destination: '/cookies-policy',
+        source: "/cookie-policy",
+        destination: "/cookies-policy",
+      },
+    ];
+  },
+
+  async redirects() {
+    return [
+      {
+        source: "/exhibiting-enquiry",
+        destination: "/register?t=exhibitor",
+        permanent: true,
       },
     ];
   },
