@@ -15,6 +15,7 @@ export type SeoFaq = {
 
 export type SeoPage = {
   url: string;
+  canonicalUrl?: string;
   title: string;
   description: string;
   keywords: string[];
@@ -47,8 +48,13 @@ export function getSeoPage(key: string): SeoPage {
 export const sitemapUrls = [
   ...new Set(
     Object.values(pages)
-      .filter((page) => page.inSitemap && !page.noIndex)
-      .map((page) => page.url)
+      .filter(
+        (page) =>
+          page.inSitemap &&
+          !page.noIndex &&
+          (page.canonicalUrl ?? page.url) === page.url
+      )
+      .map((page) => page.canonicalUrl ?? page.url)
   ),
 ];
 
@@ -60,6 +66,7 @@ export function firstQueryValue(
 
 export function buildPageMetadata(key: string): Metadata {
   const page = getSeoPage(key);
+  const canonicalUrl = page.canonicalUrl ?? page.url;
 
   const robots = page.noIndex
     ? {
@@ -90,7 +97,7 @@ export function buildPageMetadata(key: string): Metadata {
     keywords: page.keywords,
 
     alternates: {
-      canonical: page.url,
+      canonical: canonicalUrl,
     },
 
     robots,
@@ -99,7 +106,7 @@ export function buildPageMetadata(key: string): Metadata {
       type: 'website',
       title: page.title,
       description: page.description,
-      url: page.url,
+      url: canonicalUrl,
       siteName: SITE_NAME,
       locale: 'en_IN',
       images: [
@@ -121,13 +128,14 @@ export function buildPageMetadata(key: string): Metadata {
 
 export function buildPageSchema(key: string) {
   const page = getSeoPage(key);
+  const canonicalUrl = page.canonicalUrl ?? page.url;
 
   const home = `${SITE_URL}/`;
   const eventId = `${home}#indiamet-2027`;
   const organizationId = `${home}#organization`;
   const websiteId = `${home}#website`;
-  const pageId = `${page.url}#webpage`;
-  const breadcrumbId = `${page.url}#breadcrumb`;
+  const pageId = `${canonicalUrl}#webpage`;
+  const breadcrumbId = `${canonicalUrl}#breadcrumb`;
 
   const breadcrumbs = [
     {
@@ -138,12 +146,12 @@ export function buildPageSchema(key: string) {
     },
   ];
 
-  if (page.url !== home) {
+  if (canonicalUrl !== home) {
     breadcrumbs.push({
       '@type': 'ListItem',
       position: 2,
       name: page.schemaName,
-      item: page.url,
+      item: canonicalUrl,
     });
   }
 
@@ -223,7 +231,7 @@ export function buildPageSchema(key: string) {
     {
       '@type': page.schemaType,
       '@id': pageId,
-      url: page.url,
+      url: canonicalUrl,
       name: page.schemaName,
       description: page.schemaDescription,
       inLanguage: 'en-IN',
@@ -258,15 +266,15 @@ export function buildPageSchema(key: string) {
   if (page.faqs?.length) {
     graph.push({
       '@type': 'FAQPage',
-      '@id': `${page.url}#faq`,
-      url: `${page.url}#faq`,
+      '@id': `${canonicalUrl}#faq`,
+      url: `${canonicalUrl}#faq`,
       inLanguage: 'en-IN',
       isPartOf: {
         '@id': pageId,
       },
       mainEntity: page.faqs.map((faq, index) => ({
         '@type': 'Question',
-        '@id': `${page.url}#faq-${index + 1}`,
+        '@id': `${canonicalUrl}#faq-${index + 1}`,
         name: faq.question,
         acceptedAnswer: {
           '@type': 'Answer',

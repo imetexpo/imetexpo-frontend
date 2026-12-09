@@ -431,8 +431,69 @@
     ],
     "inSitemap": true
   },
+  "/register": {
+    "url": "https://www.indiametexpo.com/register",
+    "title": "Register for IndiaMet Expo 2027 | Exhibitor, Sponsor & Brochure",
+    "description": "Register for IndiaMet Expo 2027 in Pune, 13-15 May 2027. Book an exhibition stall, apply for sponsorship, or download the event brochure.",
+    "keywords": [
+      "IndiaMet registration",
+      "IndiaMet Expo 2027 registration",
+      "IndiaMet exhibitor registration",
+      "book stall IndiaMet 2027",
+      "metrology expo Pune registration",
+      "download IndiaMet brochure",
+      "IndiaMet sponsor registration"
+    ],
+    "schemaType": "WebPage",
+    "schemaName": "Register for IndiaMet Expo 2027",
+    "schemaDescription": "Register for IndiaMet Expo 2027 in Pune, 13-15 May 2027. Book an exhibition stall, apply for sponsorship, or download the event brochure.",
+    "faqs": [
+      {
+        "question": "How do I complete IndiaMet exhibitor registration?",
+        "answer": "Fill in the exhibitor form with your company and contact details. The team will contact you."
+      },
+      {
+        "question": "What details do I need to book a stall?",
+        "answer": "Company name, contact person, email, phone, products and preferred stall size."
+      },
+      {
+        "question": "What happens after I submit the form?",
+        "answer": "The team contacts you with stall options, pricing and the next steps."
+      },
+      {
+        "question": "Who can exhibit at this metrology exhibition in Pune?",
+        "answer": "Suppliers of metrology equipment, measurement technology, inspection, 3D scanning and calibration."
+      },
+      {
+        "question": "When is IndiaMet 2027? What are the IndiaMet exhibition dates?",
+        "answer": "IndiaMet Expo 2027 takes place from 13 to 15 May 2027 in Pune."
+      },
+      {
+        "question": "Where is the IndiaMet Expo in Pune held?",
+        "answer": "It is held at the Auto Cluster Exhibition Centre, Plot No. C-181, Chinchwad East, Mumbai Pune Road, Pune 411019, Maharashtra, India."
+      },
+      {
+        "question": "What are the opening hours of IndiaMet Expo 2027?",
+        "answer": "The expo is open 10:00-18:00 on 13 and 14 May 2027, and 10:00-16:00 on 15 May 2027."
+      },
+      {
+        "question": "Can I download the brochure before booking?",
+        "answer": "Yes. Use the event brochure option on the website."
+      },
+      {
+        "question": "Can I book more than one stall?",
+        "answer": "Yes. Mention your space requirement in the form and the team will suggest options."
+      },
+      {
+        "question": "Who can I contact for IndiaMet Expo 2027 queries?",
+        "answer": "Email pad@maxxmedia.in or call +91 91483 19993. For visitor queries, call visitor support on +91 63649 36468."
+      }
+    ],
+    "inSitemap": true
+  },
   "/register?t=exhibitor": {
     "url": "https://www.indiametexpo.com/register?t=exhibitor",
+    "canonicalUrl": "https://www.indiametexpo.com/register",
     "title": "IndiaMet Exhibitor Registration | Expo Pune 2027",
     "description": "Complete IndiaMet exhibitor registration for the metrology expo in Pune, 13-15 May 2027. Book your stall and meet inspection and quality buyers.",
     "keywords": [
@@ -487,7 +548,7 @@
         "answer": "Email pad@maxxmedia.in or call +91 91483 19993. For visitor queries, call visitor support on +91 63649 36468."
       }
     ],
-    "inSitemap": true
+    "inSitemap": false
   },
   "/sponsorship-opportunities": {
     "url": "https://www.indiametexpo.com/sponsorship-opportunities",
@@ -727,6 +788,7 @@
   },
   "/register?t=brochure": {
     "url": "https://www.indiametexpo.com/register?t=brochure",
+    "canonicalUrl": "https://www.indiametexpo.com/register",
     "title": "Download Brochure | IndiaMet Expo 2027 Pune",
     "description": "Download the IndiaMet Expo 2027 brochure for this measurement technology exhibition in Pune: profile, sectors, stall and venue details.",
     "keywords": [
@@ -784,7 +846,7 @@
         "answer": "Email pad@maxxmedia.in or call +91 91483 19993. For visitor queries, call visitor support on +91 63649 36468."
       }
     ],
-    "inSitemap": true
+    "inSitemap": false
   },
   "/articles": {
     "url": "https://www.indiametexpo.com/articles",
@@ -977,6 +1039,7 @@
   },
   "/register?t=sponsor": {
     "url": "https://www.indiametexpo.com/register?t=sponsor",
+    "canonicalUrl": "https://www.indiametexpo.com/register",
     "title": "Sponsor Registration | IndiaMet Expo Pune 2027",
     "description": "Register as a sponsor for IndiaMet Expo Pune 2027, a metrology exhibition in India. Promote your brand to quality and inspection buyers.",
     "keywords": [
@@ -1030,7 +1093,7 @@
         "answer": "Email pad@maxxmedia.in or call +91 91483 19993. For visitor queries, call visitor support on +91 63649 36468."
       }
     ],
-    "inSitemap": true
+    "inSitemap": false
   },
   "/awards": {
     "url": "https://www.indiametexpo.com/awards",
@@ -1210,6 +1273,7 @@
   },
   "/register?t=enquiry": {
     "url": "https://www.indiametexpo.com/register?t=enquiry",
+    "canonicalUrl": "https://www.indiametexpo.com/register",
     "title": "Visitor Registration | IndiaMet Metrology Expo 2027",
     "description": "Register your interest in visiting IndiaMet Expo 2027, a metrology and measurement technology exhibition in Pune, 13-15 May.",
     "keywords": [
@@ -1237,6 +1301,7 @@
   },
   "/register?t=awards": {
     "url": "https://www.indiametexpo.com/register?t=awards",
+    "canonicalUrl": "https://www.indiametexpo.com/register",
     "title": "Awards Enquiry | IndiaMet Metrology Awards 2027",
     "description": "Enquire about IndiaMet Awards 2027. Share your details and award category of interest with the event team.",
     "keywords": [

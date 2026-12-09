@@ -77,6 +77,10 @@ export function buildRegisterUrl(
     const params = new URLSearchParams(
         typeof existingParams === 'string' ? existingParams : existingParams?.toString(),
     );
+    if (tab !== 'awards') {
+        params.delete('category');
+        params.delete('awardCategory');
+    }
     params.set(TAB_QUERY_PARAM, tab);
     return `/register?${params.toString()}`;
 }
